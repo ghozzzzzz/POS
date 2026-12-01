@@ -1,0 +1,7 @@
+/pos-backend - Copy/
+node_modules/
+.next/
+dist/
+.env
+.env.*
+!.env.example
